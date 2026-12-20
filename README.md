@@ -140,3 +140,66 @@ Tem uma ideia de skill? Veja [como criar uma skill](skills/README.md) e abra um 
 O DIO Agent foi criado para acompanhar você nos Bootcamps e Formações da DIO. A ideia é simples: aprender na era da IA fica mais fácil quando você tem um mentor disponível a qualquer hora.
 
 Bons estudos, e vem com a gente. 🚀
+
+---
+
+# Especialização: Análise de Vulnerabilidades
+
+## Sobre a evolução
+
+Neste projeto, o DIO Agent foi especializado em Análise de Vulnerabilidades (AppSec), com foco em segurança defensiva.
+
+A proposta é transformar o agente em um mentor capaz de analisar códigos, aplicações e configurações, identificar possíveis vulnerabilidades e orientar sua correção.
+
+A especialização foi desenvolvida utilizando arquivos Markdown, sem treinamento ou alteração do modelo de inteligência artificial.
+
+## Arquivos criados e modificados
+
+| Arquivo | Alteração |
+|---|---|
+| `skills/vulnerability-analysis/SKILL.md` | Nova skill para análise de vulnerabilidades. |
+| `skills/vulnerability-analysis/README.md` | Documentação da nova skill. |
+| `agent/knowledge/security-basics.md` | Base de conhecimento sobre segurança da informação. |
+| `agent/persona.md` | Adição do comportamento especialista em segurança. |
+| `AGENTS.md` | Registro da nova skill e do conhecimento. |
+
+## Como funciona
+
+A nova especialização orienta o agente a seguir um processo:
+
+1. Entender o ambiente e o contexto.
+2. Identificar possíveis vulnerabilidades.
+3. Avaliar impacto e probabilidade.
+4. Classificar a severidade.
+5. Recomendar medidas corretivas.
+6. Validar as correções.
+
+## Como executar
+
+O projeto utiliza o DIO Agent em um harness compatível com `AGENTS.md`.
+
+Para utilizar:
+
+1. Instale e configure o Hermes conforme sua documentação oficial.
+2. Abra a pasta do projeto no VS Code.
+3. Abra o terminal integrado na pasta que contém o `AGENTS.md`.
+4. Inicie o Hermes conforme o comando indicado na documentação.
+5. Converse com o agente e solicite uma análise de segurança.
+
+## Melhoria escolhida
+
+Além da identificação de vulnerabilidades, foi adotado um formato padronizado de avaliação de riscos, considerando impacto, probabilidade e severidade.
+
+O agente também foi orientado a solicitar informações sobre o ambiente antes de recomendar comandos ou alterações, priorizando a segurança e evitando ações inadequadas.
+
+## Tecnologias e conceitos
+
+- Inteligência Artificial e agentes.
+- Markdown.
+- Engenharia de prompt.
+- AppSec.
+- Segurança da Informação.
+- OWASP.
+- MITRE ATT&CK.
+- Análise e mitigação de vulnerabilidades.
+
